@@ -17,8 +17,9 @@ jobs:
     with:
       version-file: '.tool-versions'
       enable-fmt: false
-      enable-audit: false
+      enable-audit: true
       enable-sbom: true
       enable-sbom-scan: true
       enable-dependency-submission: true
       enable-summary: true
+      audit-provenance: true
